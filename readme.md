@@ -4,7 +4,7 @@ Aplikasi dashboard visualisasi data berbasis web untuk memantau perkembangan per
 
 ## Link Deployment
 - **Live Demo (Vercel):** `[ISI_LINK_VERCEL_ANDA_DI_SINI]`
-- **Repository GitHub:** `[ISI_LINK_GITHUB_ANDA_DI_SINI]`
+- **Repository GitHub:** `https://github.com/Rayvaldord/dashboardpeninternetasean`
 
 ## Tujuan Dashboard
 Menyajikan gambaran perbandingan, komposisi tingkat adopsi, serta tren pertumbuhan penetrasi internet antarnegara ASEAN secara ringkas, interaktif, dan responsif baik di perangkat desktop maupun smartphone.
