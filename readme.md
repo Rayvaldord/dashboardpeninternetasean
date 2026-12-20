@@ -3,7 +3,7 @@
 Aplikasi dashboard visualisasi data berbasis web untuk memantau perkembangan persentase penduduk pengguna internet di 9 negara ASEAN selama periode **2000–2024**. Dibangun menggunakan **HTML, CSS, JavaScript**, dan **Chart.js**, serta di-deploy secara publik melalui **GitHub** dan **Vercel**.
 
 ## Link Deployment
-- **Live Demo (Vercel):** `[ISI_LINK_VERCEL_ANDA_DI_SINI]`
+- **Live Demo (Vercel):** `https://penetrasiinternetasean20-24.vercel.app`
 - **Repository GitHub:** `https://github.com/Rayvaldord/dashboardpeninternetasean`
 
 ## Tujuan Dashboard
